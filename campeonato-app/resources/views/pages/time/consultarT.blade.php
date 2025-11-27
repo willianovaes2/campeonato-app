@@ -1,15 +1,15 @@
 <x-layout titulo="Página Time">
     @csrf
-    <div class="card p-4">
+    <div class="card p-4" >
         <div class="d-flex align-items-center justify-content-between mb-3">
             <div>
                 <h6 class="mb-0">Gerenciar Time</h6>
                 <small class="text-secondary">Cadastre, edite ou remova Time</small>
             </div>
             <a href="/cadastrarT" class="btn btn-dark"><i class="bi bi-plus-lg me-1"></i> Novo Time</a>
-
+ 
         </div>
-
+ 
         <!-- Tabela de Jogadores -->
         <div class="table-responsive">
             <table class="table align-middle">

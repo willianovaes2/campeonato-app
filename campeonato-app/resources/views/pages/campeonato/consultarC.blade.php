@@ -7,9 +7,9 @@
                 <small class="text-secondary">Cadastre, edite ou remova Campeonato</small>
             </div>
             <a href="/cadastrarC" class="btn btn-dark"><i class="bi bi-plus-lg me-1"></i> Novo Campeonato</a>
-
+ 
         </div>
-
+ 
         <!-- Tabela de Jogadores -->
         <div class="table-responsive">
             <table class="table align-middle">

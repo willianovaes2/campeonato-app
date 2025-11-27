@@ -7,42 +7,42 @@
                     <input class="form-control" type="number" id="id" name="id" value="{{$dado->id}}" disabled required><br><br>
                 </div>
             </div>
-
+ 
             <div class="row">
                 <div class="col">
                     <label class="form-label">Nome *</label>
                     <input type="text" name="nome" class="form-control" id="nome" value="{{$dado->nome}}">
                 </div>
-
+ 
                 <div class="col">
                     <label class="form-label">Posição *</label>
-                    <input type="text" name="posicao" class="form-control" id="posicao" value="{{$dado->posicao}}"> 
+                    <input type="text" name="posicao" class="form-control" id="posicao" value="{{$dado->posicao}}">
                 </div>
             </div>
-
+ 
             <div class="row">
                 <div class="col">
                     <label class="form-label">Número *</label>
                     <input type="text" name="numero" class="form-control" id="numero" value="{{$dado->numero}}">
                 </div>
-
+ 
                 <div class="col">
                     <label class="form-label">Idade *</label>
                     <input type="text" name="idade" class="form-control" id="idade" value="{{$dado->idade}}">
                 </div>
-
+ 
                 <div class="col">
                     <label class="form-label">Time *</label>
                     <input type="text" name="timeNome" class="form-control" id="timeNome" value="{{$dado->timeNome}}">
                 </div>
             </div>
-
+ 
             <div class="d-flex align-items-center justify-content-between mb-3">
                 <div class="row">
-                    <div class="col">
+                    <div class="col" style="margin-top:20px;">
                         <button type="submit" class="btn btn-success"><i class="bi bi-check-all me-1"></i> Atualizar</button>
                         <a class="btn btn-secondary" href="/consultarPaginaInicialJ"><i class="bi bi-arrow-left-short me-1"></i> Voltar</a>
-
+ 
                         <!-- Button trigger modal -->
                         <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="bi bi-trash me-1"></i>
                             Excluir
@@ -51,7 +51,7 @@
                 </div>
             </div>
         </div>
-
+ 
         <!-- Modal -->
         <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
             <div class="modal-dialog">

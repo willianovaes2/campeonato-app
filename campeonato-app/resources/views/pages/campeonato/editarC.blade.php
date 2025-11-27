@@ -1,4 +1,4 @@
-<x-layout titulo="Editar Jogador">
+<x-layout titulo="Editar Campeonato">
     <form class="d-flex justify-content-center align-items-center" style="margin-top: 200px;" action="../atualizarC/{{$dado->id}}" method="GET">
         <div class="card p-4">
             <div class="row">
@@ -7,30 +7,30 @@
                     <input class="form-control" type="number" id="id" name="id" value="{{$dado->id}}" disabled required><br><br>
                 </div>
             </div>
-
+ 
             <div class="row">
                 <div class="col">
                     <label class="form-label">Nome *</label>
                     <input type="text" name="nome" class="form-control" id="nome" value="{{$dado->nome}}">
                 </div>
-
+ 
                 <div class="col">
                     <label class="form-label">Data de Encerramento *</label>
                     <input type="date" name="dataEncerramento" class="form-control" id="dataEncerramento" value="{{$dado->dataEncerramento}}">
                 </div>
-
+ 
                 <div class="col">
                     <label class="form-label">Endereço *</label>
                     <input type="text" name="endereco" class="form-control" id="endereco" value="{{$dado->endereco}}">
                 </div>
             </div>
-
+ 
             <div class="d-flex align-items-center justify-content-between mb-3">
                 <div class="row">
-                    <div class="col">
+                    <div class="col" style="margin-top:20px;">
                         <button type="submit" class="btn btn-success"><i class="bi bi-check-all me-1"></i> Atualizar</button>
                         <a class="btn btn-secondary" href="/consultarPaginaInicialC"><i class="bi bi-arrow-left-short me-1"></i> Voltar</a>
-
+ 
                         <!-- Button trigger modal -->
                         <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="bi bi-trash me-1"></i>
                             Excluir
@@ -39,7 +39,7 @@
                 </div>
             </div>
         </div>
-
+ 
         <!-- Modal -->
         <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
             <div class="modal-dialog">

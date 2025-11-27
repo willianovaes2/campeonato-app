@@ -7,9 +7,9 @@
                 <small class="text-secondary">Cadastre, edite ou remova Partidas</small>
             </div>
             <a href="/cadastrarP" class="btn btn-dark"><i class="bi bi-plus-lg me-1"></i> Nova Partida</a>
-
+ 
         </div>
-
+ 
         <!-- Tabela de Jogadores -->
         <div class="table-responsive">
             <table class="table align-middle">
@@ -37,7 +37,7 @@
                         <td scope="row">{{$id->campeonatoNome}}</td>
                         <td scope="row">{{$id->arbitroNome}}</td>
                         <td class="text-end">
-                            <a class="btn btn-outline-secondary btn-sm me-1" href="/editarJ/{{$id->id}}"><i class="bi bi-pencil-fill"></i></a>
+                            <a class="btn btn-outline-secondary btn-sm me-1" href="/editarP/{{$id->id}}"><i class="bi bi-pencil-fill"></i></a>
                         </td>
                     </tr>
                     @endforeach

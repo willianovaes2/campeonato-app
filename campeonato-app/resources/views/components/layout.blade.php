@@ -16,10 +16,10 @@
 <body style="font-family: 'Onest';">
     <header class="app-header py-3" style="background-color: green;">
         <div class="container-xl d-flex align-items-center justify-content-between">
-            <div class="d-flex justify-content-center align-items-center" >
+            <div class="d-flex justify-content-center align-items-center">
                 <img src="../images/logotipo.png" width="70px" alt="Logotipo do Campeonato entre Amigos">
                 <div>
-                    <h5 style="margin-left: 20px;">Campeonato Entre Amigos</h5>
+                    <h5 style="margin-left: 20px;color:white; margin-bottom:0px;">Campeonato Entre Amigos</h5>
                 </div>
             </div>
 
@@ -43,8 +43,8 @@
             </div>
         </div>
     </header>
-    <main class="d-flex justify-content-center align-items-center">
-        <div>
+    <main>
+        <diV>
             {{$slot}}
         </div>
     </main>
